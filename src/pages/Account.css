@@ -1,0 +1,21 @@
+.auth-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: none;
+    padding: 20px 25px;
+    flex-wrap: wrap;
+}
+.form-group{
+    padding: 10px;
+}
+.account-enter-buttons{
+    padding: 10px;    
+}
+.login, .password{
+    padding-right: 13px;
+}
+.enter-button{
+    padding-bottom: 10px;
+}

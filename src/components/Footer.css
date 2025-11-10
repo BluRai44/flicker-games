@@ -1,0 +1,22 @@
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  text-align: center; 
+  background-color: var(--dark);
+  flex-wrap: wrap;
+}
+.footer{
+  background-color: var(--dark);
+  padding: var(--spacing-lg);
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.footer-p{
+  background-color: var(--dark);
+}
