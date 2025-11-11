@@ -1,0 +1,32 @@
+.servers-main-cont{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: none;
+  padding: 20px 25px;
+  flex-wrap: wrap;
+}
+
+.servers-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(25rem, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+}
+
+.server-title {
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.server-text {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}

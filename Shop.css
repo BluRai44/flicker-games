@@ -1,0 +1,61 @@
+.shop-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  border: none !important;
+  border-radius: 15px !important;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  background-color: #16213e;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+}
+
+.card-img {
+  width: 150%;
+  height: 20rem;
+  object-fit: cover;
+}
+
+.card-img-overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card-title {
+    background: none;
+    color: var(--text-secondary);
+}
+.card-text {
+    background: none;
+    color: var(--text-secondary);
+    display: flex;
+    flex-wrap: wrap;
+}
+.shop-main-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: none;
+    padding: 20px 25px;
+    flex-wrap: wrap;
+}
+.almaz-shop{
+    background-color: transparent;
+}
+.shop-description, .shop-start-info, .shop-heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+}
